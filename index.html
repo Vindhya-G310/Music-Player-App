@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MUSIC PLAYER APP LEVEL-2</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- MUSIC PLAYER STARTS -->
+
+    <div class="music-player">
+      <!-- Left list section -->
+      <section class="left-section">
+        <!-- logo -->
+        <div class="wsa-logo-container">
+          <img src="./assets/logo/wsa-logo.svg" alt="WSA logo" />
+        </div>
+        <div class="songs-list-container">
+          <h2>Track List</h2>
+          <div id="song-list">
+            <!-- Add your songs dynamically -->
+            <!-- Container for each track -->
+            <div class="items-list-container">
+              <div id="item-img">
+                <img src="" alt="image-outlet" />
+              </div>
+              <div id="item-track-data">
+                <p>Title</p>
+                <p>Artist</p>
+              </div>
+
+              <div class="item-track-duration">
+                <p>duration</p>
+                <p>year</p>
+              </div>
+            </div>
+            <!-- Container for each track ends here -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Right section -->
+      <!-- Player with controls -->
+      <div class="player-container">
+        <div id="thumbnail-container">
+          <img
+            src="./assets/icons/music-icon.svg"
+            alt="thumbnail"
+            id="thumbnail"
+          />
+        </div>
+        <div class="track-details">
+          <p id="player-title">In the End</p>
+          <p id="player-description">Linkin Park</p>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+          <!-- Track Length -->
+          <div class="track-progress">
+            <input
+              type="range"
+              id="progress"
+              min="0"
+              max="100"
+              value="0"
+              step="1"
+              style="padding: 0"
+            />
+
+            <!-- Display start and time left -->
+            <div class="time" id="current-time">00:00</div>
+            <div class="time" id="time-left">-2:25</div>
+          </div>
+
+          <!-- Control buttons -->
+          <div class="btn-group">
+            <button id="shuffle">
+              <img
+                src="./assets/icons/shuffle-highlighted.svg"
+                alt="restart"
+                id="shuffle-img"
+              />
+            </button>
+            <button class="next-prev-btn" id="prev">
+              <img src="./assets/icons/prev.svg" alt="Previous button" />
+            </button>
+            <button id="play-pause">
+              <img src="./assets/icons/pause-button.svg" alt="paused" />
+            </button>
+            <button class="next-prev-btn" id="next">
+              <img src="./assets/icons/next.svg" alt="Next button" />
+            </button>
+            <button id="repeat">
+              <img id="loop-img" src="./assets/icons/loop.svg" alt="Loop" />
+            </button>
+          </div>
+
+          <!-- Volume and playback speed controls -->
+          <div class="player-bottom-controls">
+            <div class="volume-container">
+              <img src="./assets/icons/volume-low.svg" alt="low volume" />
+              <input
+                type="range"
+                id="volume"
+                min="0"
+                max="1"
+                value="1"
+                step="0.1"
+                class="volume-range"
+              />
+              <img src="./assets/icons/volume-high.svg" alt="High volume" />
+            </div>
+            <!-- Playback speed -->
+            <div class="custom-dropdown-container" id="custom-dropdown">
+              <div class="custom-dropdown-selected" id="selectedValue">
+                <img
+                  src="./assets/icons/headphone.svg"
+                  alt="playback"
+                />Playback speed
+                <img
+                  src="./assets/icons/arrow.svg"
+                  alt=""
+                  id="dropdown-arrow"
+                />
+
+                <div class="custom-dropdown-items" id="dropdown-list-items">
+                  <div data-value="2" class="custom-dropdown-item">2</div>
+                  <div data-value="1.5" class="custom-dropdown-item">1.5</div>
+                  <div data-value="1.25" class="custom-dropdown-item">1.25</div>
+                  <div
+                    class="custom-dropdown-item selected-speed"
+                    data-value="1"
+                  >
+                    Normal
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Music player ends -->
+
+    <!-- Popup model -->
+    <div id="preview-modal" class="modal">
+      <div class="modal-content">
+        <div class="modal-image-container">
+          <span class="close" id="close-modal">
+            <img src="./assets/icons/close.svg" alt="close popup" />
+          </span>
+          <img src="./assets/dummy.JPG" alt="" id="preview-image" />
+          <p class="verified-badge" id="verified">
+            <img src="./assets/icons/verified.svg" alt="" />Verified Tag
+          </p>
+          <p id="preview-artist">Artist</p>
+        </div>
+
+        <div id="preview-details">
+          <div class="preview-status">
+            <h1 id="follower-count">123456</h1>
+            <p>Followers</p>
+            <h1 id="listner-count">7890123</h1>
+            <p>Monthly listner</p>
+          </div>
+          <p id="preview-description">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Dicta,consequuntur vero fugit eum itaque veritatis velit sapiente
+            undedolorum tempora voluptatum aliquam enim non ducimus quae?
+            Sapienteporro consequatur quia. Velit id ad tempora iste iure
+            debitis namet! Non excepturi incidunt sapiente enim repellat aliquam
+            aperiamipsam dolorum impedit facilis odit, in ex. Tempore
+            possimusrecusandae consequatur. Soluta, reprehenderit. Autem enim au
+            nisivoluptatpraesentium natus, totam est dignissimos,
+            nesciunt,possimus fugit vel neque sit! Illo impedit odit repellat
+            totam molestiae voluptatum, et quo culpa expedita dignissimos quis
+            odio!Ex neque deserunt amet repudiandae accusantium temporibus
+            aspernatur culpa. Quam, magni saepe facere adipisci fugiat iure
+            repellat ab odit voluptates eaque debitis sequi corporis minima
+            nobis vel ipsa repellendus sint. Est facere, sequi maxime quae quo
+            provident totam accusantium quos quaerat distinctio animi doloribus,
+            veritatis fugit numquam consequuntur aperiam ullam, molestiae quis.
+            In doloribus sequi iste quidem, modi a optio? Lorem ipsum dolor sit
+            amet consectetur, adipisicing elit. Quisquam magnam fugiat magni rem
+            tempore a libero quos distinctio facilis, dignissimos non placeat
+            fuga. Quae ipsa eveniet sit? Iure, magnam aperiam! Lorem, ipsum
+            dolor sit amet consectetur adipisicing elit. Tenetur ipsam officia
+            error quia nisi dignissimos ratione, quibusdam iusto delectus amet,
+            expedita nesciunt ipsum porro sapiente asperiores eos alias veniam
+            repellat. Repellat quam sunt laborum modi sequi nesciunt repudiandae
+            temporibus perspiciatis eaque omnis atque quaerat id autem magnam
+            consequatur eum maxime alias molestias ratione distinctio
+            praesentium minima, veritatis incidunt cum? Quo. Ad, id delectus,
+            quo unde quod nisi adipisci saepe fuga voluptates labore
+            voluptatibus quasi velit pariatur magni maiores veritatis facere
+            aliquid, odit eius. Dolore totam excepturi impedit quod
+            exercitationem nostrum? Corrupti, iure delectus, deleniti corporis
+            velit odio deserunt expedita nobis quibusdam temporibus ad labore
+            ex, reprehenderit tempora optio repellendus laboriosam. A tenetur
+            aut impedit voluptatum exercitationem. Corporis ipsam repellat ex.
+            Rem asperiores unde eius magnam omnis autem expedita ab doloribus?
+            Doloremque autem molestias aliquid exercitationem iure optio
+            cupiditate placeat, soluta magnam, consequuntur laborum eum
+            accusantium recusandae et? Natus, sit repellat? Nobis at dolore
+            fugit ipsam impedit repellendus laborum eaque laboriosam culpa, fuga
+            eius quae aliquam debitis nostrum vel odit dolores excepturi soluta
+            expedita optio nesciunt possimus, quasi consequatur perferendis?
+            Ratione? Optio reiciendis reprehenderit ipsum possimus natus magni
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script src="./javascript/script.js"></script>
+  </body>
+</html>
+
+<!-- <div class="item-container" data-index=0> 
+  <div class="item-img"> 
+    <img src="" alt="image outline" />
+   </div> 
+   <div class="track-data-container">
+     <p class ="track-title">Title</p> 
+     <p class ="track-artist">Artist</p>
+     </div> 
+     <div class="track-duration-conatiner"> 
+      <p class= "track-duration">duration</p> 
+      <p class ="track-year">year</p> 
+    </div> 
+  </div> -->
